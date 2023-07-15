@@ -41,10 +41,10 @@
 - 클라이언트가 이해할 수 있는 컨텐츠 인코딩
 ```http
 <Example>
-Accept-Encoding: gzip              // 32bit CRC +  Lempel-Ziv coding 압축
+Accept-Encoding: gzip          // 32bit CRC +  Lempel-Ziv coding 압축
 Accept-Encoding: compress      // LZW 알고리즘
-Accept-Encoding: deflate          // deflate 압축 알고리즘 + zlib 구조
-Accept-Encoding: br                  // Brotli 알고리즘
+Accept-Encoding: deflate       // deflate 압축 알고리즘 + zlib 구조
+Accept-Encoding: br            // Brotli 알고리즘
 ```
 ### User-Agent
 - 클라이언트의 브라우저, 운영 체제, 버전 등의 정보
@@ -60,11 +60,11 @@ User-Agent: Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/fir
 - 클라이언트에게 보내는 컨텐츠의 타입
 ```http
 <Example>
-Content-Type: text/css                         // CSS
-Content-Type: text/html                      // HTML
-Content-Type: text/javascript              // JS
-Content-Type: application/pdf            // PDF
-Content-Type: application/json           // json
+Content-Type: text/css               // CSS
+Content-Type: text/html              // HTML
+Content-Type: text/javascript        // JS
+Content-Type: application/pdf        // PDF
+Content-Type: application/json       // json
 Content-Type: multipart/form-data    // 파일
 ```
 ### Set-Cookie
